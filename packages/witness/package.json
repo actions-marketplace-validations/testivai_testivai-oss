@@ -101,7 +101,7 @@
     "@types/node": "^20.19.43",
     "@types/pngjs": "^6.0.5",
     "jest": "^30.5.2",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "typescript": "^6.0.3"
   },
   "engines": {
